@@ -3,7 +3,7 @@
 Electrical Engineering student at Southern Mindanao Colleges building **OMEGA** systems, formal proofs, security tooling, and media pipelines.
 
 ## Active Fleet
-- **[omega-ai-network](https://github.com/NelloGem1/omega-ai-network)** — Python gateways, cryptographic auditing, and security lab (`rebuild/clean-main` slim branch available).
+- **[omega-ai-network](https://github.com/NelloGem1/omega-ai-network)** — Python gateways, cryptographic auditing, and security lab.
 - **[omega-fleet](https://github.com/NelloGem1/omega-fleet)** — Multi-node governance policies, recovery reports, and security audits.
 - **[omega-deck](https://github.com/NelloGem1/omega-deck)** — Control plane, marshal codec, agent corps, and ops dashboard.
 - **[prime-visual-proof](https://github.com/NelloGem1/prime-visual-proof)** — Visual proofs, Lean 4 / prime exploration notes, and verification artifacts.
